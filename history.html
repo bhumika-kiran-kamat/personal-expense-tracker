@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker | History</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="output.css">
+  <link rel="stylesheet" href="animations.css">
+</head>
+<body class="theme-transition min-h-screen bg-[#f4f7fc] text-slate-900 dark:bg-[#0f172a] dark:text-white">
+  <main class="mx-auto max-w-7xl p-4 md:p-8">
+    <a href="dashboard.html" class="mb-5 inline-block rounded-lg bg-[#1e293b] px-4 py-2.5 text-white transition-all hover:-translate-y-0.5 hover:bg-green-500">← Back to Dashboard</a>
+    <h1 class="mb-6 text-2xl font-bold md:text-3xl">Transaction History</h1>
+    <section class="fade-up mb-5 grid gap-3 rounded-2xl border border-slate-100 bg-white p-4 shadow-lg dark:border-slate-700 dark:bg-slate-800 sm:grid-cols-2 lg:grid-cols-4">
+      <input id="searchInput" type="search" placeholder="Search by title" class="input-glow w-full rounded-xl border border-slate-300 px-3 py-2.5 text-slate-900 outline-none">
+      <select id="categoryFilter" class="input-glow w-full rounded-xl border border-slate-300 px-3 py-2.5 text-slate-900 outline-none"><option value="">All Categories</option><option>Food</option><option>Travel</option><option>Shopping</option><option>Bills</option><option>Entertainment</option><option>Salary</option><option>Health</option><option>Education</option><option>Others</option></select>
+      <select id="typeFilter" class="input-glow w-full rounded-xl border border-slate-300 px-3 py-2.5 text-slate-900 outline-none"><option value="">All Types</option><option value="Income">Income</option><option value="Expense">Expense</option></select>
+      <select id="sortFilter" class="input-glow w-full rounded-xl border border-slate-300 px-3 py-2.5 text-slate-900 outline-none"><option value="newest">Newest date</option><option value="oldest">Oldest date</option><option value="highest">Highest amount</option><option value="lowest">Lowest amount</option></select>
+    </section>
+    <div class="fade-in overflow-x-auto rounded-2xl border border-slate-100 bg-white shadow-lg dark:border-slate-700 dark:bg-slate-800">
+      <table class="w-full min-w-[720px] border-collapse">
+        <thead class="bg-green-500 text-white"><tr><th class="p-4 text-left">Title</th><th class="p-4 text-left">Amount</th><th class="p-4 text-left">Category</th><th class="p-4 text-left">Date</th><th class="p-4 text-left">Type</th><th class="p-4 text-left">Action</th></tr></thead>
+        <tbody id="historyData"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="js/history.js"></script>
+</body>
+</html>
